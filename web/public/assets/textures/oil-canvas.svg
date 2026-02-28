@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect width="16" height="16" fill="#6a5742"/>
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#806a52" stroke-opacity="0.45"/>
+      <line x1="8" y1="0" x2="8" y2="16" stroke="#4d3f32" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" fill="url(#p)"/>
+</svg>

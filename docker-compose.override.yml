@@ -1,0 +1,17 @@
+services:
+  web:
+    ports:
+      - "3001:3000"
+  api:
+    ports:
+      - "18000:8000"
+  redis:
+    ports:
+      - "16379:6379"
+  minio:
+    ports:
+      - "19000:9000"
+      - "19001:9001"
+  ollama:
+    ports:
+      - "11435:11434"

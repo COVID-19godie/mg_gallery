@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <filter id="n" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence baseFrequency="1.15" numOctaves="2" seed="17"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.09"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="256" height="256" filter="url(#n)" fill="#ffffff"/>
+</svg>

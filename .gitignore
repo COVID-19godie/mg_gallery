@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules
+**/node_modules/
+.next/
+web/.next/
+web/out/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# Runtime data
+.env
+.env.*
+.env.local
+*.db
+data/runtime/
+data/uploads/
+data/processed/
+data/thumbs/
+data/minio/
+data/ollama/
+
+# Editors / temp
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
